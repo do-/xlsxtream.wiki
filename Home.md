@@ -1,0 +1,23 @@
+
+
+# Installation
+```
+npm install xlsxtream
+```
+
+# Usage
+```js
+const xlsx = require ('xlsxtream')
+
+const workbook = xlsx.open ('/path/to/book.xlsx')
+
+const worksheet = workbook.sheetByName.Sheet1
+//const worksheet = workbook.sheets [0]
+
+const rows = await ws.getObjectStream ()
+/*
+for await (const [A, B, C] of rows) {
+  console.log (`A=${A}, B=${B}, C=${C}`)
+}
+*/
+```
