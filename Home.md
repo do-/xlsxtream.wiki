@@ -18,6 +18,7 @@ const rows = await ws.getObjectStream ()
 /*
 for await (const [A, B, C] of rows) {
   console.log (`A=${A}, B=${B}, C=${C}`)
+  console.log (` (read ${worksheet.position} of ${worksheet.size} bytes)`)
 }
 */
 ```
