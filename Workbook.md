@@ -36,11 +36,17 @@ This synchronous method takes an [XMLNode](https://github.com/do-/node-xml-toolk
 ### `load`
 This top level asynchronous method invokes all other necessary `load... ()`.
 
-### `loadZipList'
+### `loadZipList`
 This asynchronous method sets the `zipList` property by reading metainformation from the `.xlsx` file.
 
-### `loadRelationships'
+### `loadRelationships`
 This asynchronous method sets the `relationships` property by reading metainformation from the `xl/_rels/workbook.xml.rels` file.
 
-### `loadWorkbook'
+### `loadWorkbook`
 This asynchronous method sets the `root` property by reading metainformation from the `xl/workbook.xml` file and then calculates `sheets` and `sheetByName`.
+
+### `loadSharedStrings`
+This asynchronous method sets the `sharedStrings` property by reading the shared strings vocabulary.
+
+### `loadSharedStrings`
+This asynchronous method sets the `numFmtId` property by reading the `xl/styles.xml` file.
