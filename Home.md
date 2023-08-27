@@ -1,10 +1,9 @@
-
+`xlsxtream` is a module for reading `.xlsx` (and, in general, [OOXML](https://en.wikipedia.org/wiki/Office_Open_XML)) workbooks using node.js [streams API](https://nodejs.org/dist/latest/docs/api/stream.html).
 
 # Installation
 ```
 npm install xlsxtream
 ```
-
 # Usage
 ```js
 const xlsx = require ('xlsxtream')
