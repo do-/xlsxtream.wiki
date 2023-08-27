@@ -14,8 +14,9 @@ const worksheet = workbook.sheetByName.Sheet1
 ### `getObjectStream`
 This asynchronous no-arguments method returns an instance of object mode readable stream representing the worksheet's rows. For each `<row ...>`, an Object (normally, Array of Strings, see `toObject` below) is returned.
 
-const rows = await ws.getObjectStream ()
 ```js
+const rows = await ws.getObjectStream ()
+
 for await (const [A, B, C] of rows) {
   console.log (`A=${A}, B=${B}, C=${C}`)
   console.log (` (read ${worksheet.position} of ${worksheet.size} bytes)`)
