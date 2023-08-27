@@ -34,3 +34,9 @@ This synchronous method takes an [XMLNode](https://github.com/do-/node-xml-toolk
 ## Loading
 ### `load`
 This top level asynchronous method invokes all other necessary `load... ()`.
+
+### `loadZipList'
+This asynchronous method sets the `zipList` property by reading metainformation from the `.xlsx` file.
+
+### `loadWorkbook'
+This asynchronous method ...
