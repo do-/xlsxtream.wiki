@@ -10,11 +10,19 @@ const worksheet = workbook.sheetByName.Sheet1
 ```
 
 # Methods
-## `getObjectStream`
+## Basic usage
+### `getObjectStream`
 This asynchronous no-arguments method returns an instance of object mode readable stream representing the worksheet's rows. For each `<row ...>`, an Object (normally, Array of Strings, see `toObject` below) is returned.
 
+## Advanced usage
 ### `toObject`
 This synchronous method takes an [XMLNode](https://github.com/do-/node-xml-toolkit/wiki/XMLNode) representing a `<row ...>` element and returns the object to be read from the stream. The default implementation returns the array of the parent workbook's `getCellValue`' results for each child element. Application developers may opt to redefine this method in place.
+
+### `getXMLNodeStream`
+This asynchronous no-arguments method returns an instance of object mode readable stream of [XMLNode](https://github.com/do-/node-xml-toolkit/wiki/XMLNode)s representing the worksheet's `<row ...>` elements. 
+
+### `getXMLStream`
+This asynchronous no-arguments method returns an instance of binary readable stream representing the worksheet's XML source.
 
 # Properties
 ## General purpose
