@@ -1,5 +1,7 @@
 `Workbook` is a class representing common information about an `.xlsx` file.
 
+Once created, it's basically used to access individual [Worksheet](Worksheet)s using `sheetByName` or `sheets` properties.
+
 # Constructor
 You don't call it directly. As reading `.xlsx` requires some asynchronous processes, instances of this class are created by calling the global `open` function. Its only argument is the path to an `.xlsx` file.
 
