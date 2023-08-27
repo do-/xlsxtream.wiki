@@ -14,4 +14,5 @@ const workbook = xlsx.open ('/path/to/book.xlsx')
 | `path` | path to the `.xlsx` file | 
 | `sheets` | Array of child [Worksheet](Worksheet) objects | Mostly useful for single sheet books
 | `sheetByName` | Index of [Worksheet](Worksheet) objects | 
-
+| `sharedStrings` | Array of child shared strings | To decode `t="s"` cells
+| `numFmtId` | Array of `numFmtId` values | To decode cells with type derived from style
