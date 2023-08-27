@@ -48,5 +48,5 @@ This asynchronous method sets the `root` property by reading metainformation fro
 ### `loadSharedStrings`
 This asynchronous method sets the `sharedStrings` property by reading the shared strings vocabulary.
 
-### `loadSharedStrings`
+### `loadStyles`
 This asynchronous method sets the `numFmtId` property by reading the `xl/styles.xml` file.
