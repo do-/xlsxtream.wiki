@@ -20,3 +20,5 @@ const workbook = xlsx.open ('/path/to/book.xlsx')
 | `path` | path to the `.xlsx` file | 
 | `sharedStrings` | Array of child shared strings | To decode `t="s"` cells
 | `numFmtId` | Array of `numFmtId` values | To decode cells with type derived from style
+| `relationships` | Parsed `xl/_rels/workbook.xml.rels` |
+| `zipList`| Array of objects representing '.xlsx'' ZIP entries | 
