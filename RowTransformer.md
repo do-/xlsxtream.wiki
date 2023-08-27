@@ -1,0 +1,1 @@
+`RowTransformer` is a [Worksheet](Worksheet)'s helper [transform stream](https://nodejs.org/dist/latest/docs/api/stream.html#class-streamtransform).
