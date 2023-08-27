@@ -28,7 +28,12 @@ This asynchronous no-arguments method returns an instance of binary readable str
 ## General purpose
 | Name   | Description | Notes
 | ------ | ----- | -- |
+| `size` | The size of `sheet${n}.xml`, in bytes, BigInt | Uncompressed
+| `position` | Number of bytes read so far, BigInt | May be used to report the progress
 
 ## For internal use
 | Name   | Description | Notes
 | ------ | ----- | -- |
+| `book` | The parent [Workbook](Workbook) instance | 
+| `id` | The relationship id of this worksheet | 
+| `path` | The path to this worksheet's ZIP entry | 
