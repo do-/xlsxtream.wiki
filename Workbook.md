@@ -23,6 +23,7 @@ const workbook = xlsx.open ('/path/to/book.xlsx')
 | `path` | path to the `.xlsx` file | 
 | `sharedStrings` | Array of child shared strings | To decode `t="s"` cells
 | `numFmtId` | Array of `numFmtId` values | To decode cells with type derived from style
+| `root` | Parsed `xl/workbook.xml` |
 | `relationships` | Parsed `xl/_rels/workbook.xml.rels` |
 | `zipList`| ZIP TOC | see [zip.list](https://github.com/do-/unzippo)
 
@@ -38,5 +39,8 @@ This top level asynchronous method invokes all other necessary `load... ()`.
 ### `loadZipList'
 This asynchronous method sets the `zipList` property by reading metainformation from the `.xlsx` file.
 
+### `loadRelationships'
+This asynchronous method sets the `relationships` property by reading metainformation from the `xl/_rels/workbook.xml.rels` file.
+
 ### `loadWorkbook'
-This asynchronous method ...
+This asynchronous method sets the `root` property by reading metainformation from the `xl/workbook.xml` file and then calculates `sheets` and `sheetByName`.
