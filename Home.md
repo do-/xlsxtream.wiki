@@ -1,6 +1,6 @@
 `xlsxtream` is a module for reading tabulated data from `.xlsx` (and, in general, [OOXML](https://en.wikipedia.org/wiki/Office_Open_XML)) workbooks using node.js [streams API](https://nodejs.org/dist/latest/docs/api/stream.html). 
 
-Only common workbook data (including shared strings list) are kept in memory; worksheets are read row by row using a chain of transform streams.
+Only common workbook data (including shared strings list) are kept in memory; worksheets are read row by row using a chain of [transform streams](https://nodejs.org/dist/latest/docs/api/stream.html#class-streamtransform).
 
 # Installation
 ```
