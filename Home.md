@@ -4,7 +4,7 @@ Only common workbook data (including the shared strings list) are kept in memory
 
 Basically, rows read are represented by [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)s of [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)s. Dates are presented in `YYYY-MM-DD` format, time in `HH:MI:SS`.
 
-No effort is made to properly map scalar values to javaScript objects as the presumed module's purpose is to transform `.xlsx` into (CSV)[https://datatracker.ietf.org/doc/html/rfc4180] and other text formats for further bulk load into databases and similar operations.
+No effort is made to properly map scalar values to javaScript objects as the presumed module's purpose is to transform `.xlsx` into [CSV](https://datatracker.ietf.org/doc/html/rfc4180) and other text formats for further bulk load into databases and similar operations.
 
 # Installation
 ```
