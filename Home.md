@@ -12,7 +12,8 @@ const xlsx = require ('xlsxtream')
 const workbook = xlsx.open ('/path/to/book.xlsx')
 
 const worksheet = workbook.sheetByName.Sheet1
-//const worksheet = workbook.sheets [0]
+// const worksheet = workbook.sheets [0]
+// worksheet.toObject = function (xmlNode) {return ...}
 
 const rows = await ws.getObjectStream ()
 /*
