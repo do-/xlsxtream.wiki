@@ -1,0 +1,1 @@
+`Worksheet` is a class representing data necessary to read the contents of a single [Workbook](Workbook)'s sheet (but not the contents itself).
