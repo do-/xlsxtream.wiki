@@ -28,7 +28,9 @@ for await (const [A, B, C] of rows) {
 }
 */
 ```
-# API
+
+For more information, consult the API reference:
+
 * [Workbook](Workbook)
   * [Worksheet](Worksheet)
     * [RowTransformer](RowTransformer)
