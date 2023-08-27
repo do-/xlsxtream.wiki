@@ -1,10 +1,10 @@
 `xlsxtream` is a module for reading tabulated data from `.xlsx` (and, in general, [OOXML](https://en.wikipedia.org/wiki/Office_Open_XML)) workbooks using node.js [streams API](https://nodejs.org/dist/latest/docs/api/stream.html). 
 
-Only common workbook data (including the shared strings list) are kept in memory; worksheets content is being read row by row using a chain of [transform streams](https://nodejs.org/dist/latest/docs/api/stream.html#class-streamtransform).
+Only common workbook data (including the shared strings list) are kept in memory; worksheets content is read row by row using a chain of [transform streams](https://nodejs.org/dist/latest/docs/api/stream.html#class-streamtransform).
 
 Basically, rows read are represented by [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)s of [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)s. Dates are presented in `YYYY-MM-DD` format, time in `HH:MI:SS`.
 
-No effort is made to properly map scalar values to javaScript objects as the presumed main purpose
+No effort is made to properly map scalar values to javaScript objects as the presumed module's purpose is to transform `.xlsx` into (CSV)[https://datatracker.ietf.org/doc/html/rfc4180] and other text formats for further bulk load into databases and similar operations.
 
 # Installation
 ```
