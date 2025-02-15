@@ -28,11 +28,6 @@ const workbook = xlsx.open ('/path/to/book.xlsx')
 | `zipList`| ZIP TOC | see [zip.list](https://github.com/do-/unzippo)
 
 # Methods
-## Runtime
-### `getCellValue`
-This synchronous method takes an [XMLNode](https://github.com/do-/node-xml-toolkit/wiki/XMLNode) representing a `<c ...>` element and returns the string representing the value of the corresponding cell.
-
-## Loading
 ### `load`
 This top level asynchronous method invokes all other necessary `load... ()`.
 
