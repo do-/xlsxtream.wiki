@@ -1,0 +1,1 @@
+`Cell` is a class representing a single `<c>` element of a [Row](Row).
