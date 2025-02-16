@@ -16,6 +16,8 @@ This synchronous no-arguments method returns an Array of Strings representing va
 
 The array length is determined by the logical index (the `"r"` attribute) of the last `<c>` child element. Skipped cells (missing from XML) are shown as zero length strings (`''`).
 
+All other strings are generated with [Cell.valueOf ()](https://github.com/do-/xlsxtream/wiki/Cell#valueof-).
+
 This method is used internally by `Worksheet.getObjectStream ()`.
 
 ```js
