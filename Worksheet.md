@@ -1,7 +1,7 @@
 `Worksheet` is a class representing data necessary to read the contents of a single [Workbook](Workbook)'s sheet (but not the contents itself).
 
 # Constructor
-You don't call it directly: all possible instances are created when loading a [Workbook](Workbook). Application have to only access to sheets:
+You don't call it directly: all possible instances are created when loading a [Workbook](Workbook). Application code should only access to sheets:
 * either by number (normally, 0: for single sheet books)
 * or by visible name;
 ```js
