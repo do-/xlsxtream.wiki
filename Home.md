@@ -14,15 +14,27 @@ npm install xlsxtream
 ```js
 const xlsx = require ('xlsxtream')
 
-const workbook = await xlsx.open ('/path/to/book.xlsx')
+const wb = await xlsx.open ('/path/to/book.xlsx')
 
-const worksheet = workbook.sheetByName.Sheet1
-// const worksheet = workbook.sheets [0] // WARNING: physical order
+const ws = wb.sheetByName.Sheet1
+// const ws = workbook.sheets [0] // WARNING: physical order
 
+// just measuring 
+const lastRow = await ws.getLastRow ()
+if (lastRow.index > 10000) throw Error ('Size limit exceeded')
+
+// simple text conversion
 const stringArrays = await ws.getObjectStream ()
 for await (const [A, B, C] of stringArrays) {
   console.log (`A=${A}, B=${B}, C=${C}`)
   console.log (` (read ${worksheet.position} of ${worksheet.size} bytes)`)
+}
+
+// advanced processing
+const rows = await ws.getRowStream()
+for await (const row of rows) {
+  for (const cell of cells) {
+  }
 }
 ```
 
