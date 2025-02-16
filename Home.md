@@ -23,7 +23,7 @@ const ws = wb.sheetByName.Sheet1
 const lastRow = await ws.getLastRow ()
 if (lastRow.index > 10000) throw Error ('Size limit exceeded')
 
-// simple text conversion
+// converting to text, easy
 const stringArrays = await ws.getObjectStream ()
 for await (const [A, B, C] of stringArrays) {
   console.log (`A=${A}, B=${B}, C=${C}`)
@@ -33,7 +33,14 @@ for await (const [A, B, C] of stringArrays) {
 // advanced processing
 const rows = await ws.getRowStream()
 for await (const row of rows) {
+//console.log (`Logical #${row.index}, physical #${row.num}`)
   for (const cell of cells) {
+    if (cell === null) {
+      // empty cell, missing from XML
+    }
+    else {
+      // process cell.index, cell.valueOf () etc.
+    }
   }
 }
 ```
