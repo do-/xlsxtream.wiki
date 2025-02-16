@@ -33,7 +33,7 @@ for await (const [A, B, C] of stringArrays) {
 // advanced processing
 const rows = await ws.getRowStream()
 for await (const row of rows) {
-//console.log (`Logical #${row.index}, physical #${row.num}`)
+  console.log (`Logical #${row.index}, physical #${row.num}`)
   for (const cell of cells) {
     if (cell === null) {
       // empty cell, missing from XML
@@ -44,12 +44,4 @@ for await (const row of rows) {
   }
 }
 ```
-
-For more information, consult the API reference:
-
-* [Workbook](Workbook)
-  * [Worksheet](Worksheet)
-    * [Row](Row)
-      * [Cell](Cell)
-* [Utils](Utils)
     
