@@ -33,7 +33,7 @@ None of these is to ever be called directly. `await xlsx.open (fileName)` instea
 This top level asynchronous method invokes all other necessary `load... ()`.
 
 ### `loadRelationships`
-This asynchronous method sets the `relationships` property by reading metainformation from the `xl/_rels/workbook.xml.rels` file.
+This asynchronous method sets the `relationships` property by reading metainformation from the `xl/_rels/workbook.xml.rels` file and launches other methods based on the information found.
 
 ### `loadSharedStrings`
 This asynchronous method sets the `sharedStrings` property by reading the shared strings vocabulary.
