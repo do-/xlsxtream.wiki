@@ -10,7 +10,7 @@
 
 # Methods
 ## `valueOf ()`
-This synchronous no-arguments method returns a String representing the cell's datum.
+This synchronous no-arguments method overriding the standard [one](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/valueOf) returns a String representing the cell's datum.
 
 Numbers are read from XML as is (so, with `.` as the decimal delimiter, no formatting). Dates are presented in `YYYY-MM-DD` format, time in `HH:MI:SS`. 
 
