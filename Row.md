@@ -20,4 +20,5 @@ This method is used internally by `Worksheet.getObjectStream ()`.
 
 ```js
 const [A, B, C] = myRow.toArrayOfStrings ()
+console.log (`A=${A}, B=${B}, C=${C}`)
 ```
