@@ -38,7 +38,13 @@ for await (const {localName, attributes, children} of nodes) /*if (localName ===
 This asynchronous no-arguments method returns an instance of binary [readable stream](https://nodejs.org/docs/latest/api/stream.html#readable-streams) representing the worksheet's XML source: a single ZIP entry.
 
 ```js
-const is = await ws.getXMLStream ().on ('data', chunk => {/*process it*/})
+const is = await ws.getXMLStream ()
+await new Promise ((ok, fail) => {  
+    is
+      .on ('error', fail)
+      .on ('end', ok)
+      .on ('data', chunk => {/*process it*/})
+}
 ```
 
 # Properties
