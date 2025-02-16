@@ -11,3 +11,5 @@
 # Methods
 ## `valueOf ()`
 This synchronous no-arguments method returns a String representing the cell's datum.
+
+Numbers are read from XML as is (so, with `.` as the decimal delimiter, no formatting). Dates are presented in `YYYY-MM-DD` format, time in `HH:MI:SS`. No effort is made to properly map scalar values to javaScript objects as the presumed module's purpose is to transform `.xlsx` into [CSV](https://datatracker.ietf.org/doc/html/rfc4180) and other text formats for further bulk load into databases and similar operations.
