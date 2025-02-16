@@ -14,19 +14,16 @@ npm install xlsxtream
 ```js
 const xlsx = require ('xlsxtream')
 
-const workbook = xlsx.open ('/path/to/book.xlsx')
+const workbook = await xlsx.open ('/path/to/book.xlsx')
 
 const worksheet = workbook.sheetByName.Sheet1
 // const worksheet = workbook.sheets [0]
-// worksheet.toObject = function (xmlNode) {return ...}
 
-const rows = await ws.getObjectStream ()
-/*
-for await (const [A, B, C] of rows) {
+const stringArrays = await ws.getObjectStream ()
+for await (const [A, B, C] of stringArrays) {
   console.log (`A=${A}, B=${B}, C=${C}`)
   console.log (` (read ${worksheet.position} of ${worksheet.size} bytes)`)
 }
-*/
 ```
 
 For more information, consult the API reference:
