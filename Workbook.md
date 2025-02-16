@@ -23,7 +23,7 @@ const workbook = await xlsx.open ('/path/to/book.xlsx')
 | `path` | path to the `.xlsx` file | 
 | `sharedStrings` | Array of child shared strings | To decode `t="s"` cells
 | `numFmtId` | Array of `numFmtId` values | To decode cells with type derived from style
-| `zipList`| ZIP TOC | see [zip.entries()](https://www.npmjs.com/package/node-stream-zip#:~:text=entries%20%3D%20await-,zip.entries(),-%3B%0Afor%20()
+| `zipList`| ZIP TOC | see `entries`, [`node-stream-zip`](https://www.npmjs.com/package/node-stream-zip)
 
 # Methods
 ### `load`
