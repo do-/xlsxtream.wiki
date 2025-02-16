@@ -30,5 +30,6 @@ For more information, consult the API reference:
 
 * [Workbook](Workbook)
   * [Worksheet](Worksheet)
+    * [Row](Row)
 * [Utils](Utils)
     
