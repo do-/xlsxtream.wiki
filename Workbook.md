@@ -20,26 +20,27 @@ const workbook = await xlsx.open ('/path/to/book.xlsx')
 ## For internal use
 | Name   | Description | Notes
 | ------ | ----- | -- |
-| `path` | path to the `.xlsx` file | 
-| `sharedStrings` | Array of child shared strings | To decode `t="s"` cells
 | `numFmtId` | Array of `numFmtId` values | To decode cells with type derived from style
+| `path` | path to the `.xlsx` file | 
+| `sharedStrings` | Array of [shared strings](https://learn.microsoft.com/en-us/office/open-xml/spreadsheet/working-with-the-shared-string-table?tabs=cs) | To decode `t="s"` cells
+| `sheetId2Name` | the Map of internal IDs to visible sheet names | 
 | `zipList`| ZIP TOC | see `entries`, [`node-stream-zip`](https://www.npmjs.com/package/node-stream-zip)
 
 # Methods
 ### `load`
 This top level asynchronous method invokes all other necessary `load... ()`.
 
-### `loadZipList`
-This asynchronous method sets the `zipList` property by reading metainformation from the `.xlsx` file.
-
 ### `loadRelationships`
 This asynchronous method sets the `relationships` property by reading metainformation from the `xl/_rels/workbook.xml.rels` file.
-
-### `loadWorkbook`
-This asynchronous method sets the `root` property by reading metainformation from the `xl/workbook.xml` file and then calculates `sheets` and `sheetByName`.
 
 ### `loadSharedStrings`
 This asynchronous method sets the `sharedStrings` property by reading the shared strings vocabulary.
 
 ### `loadStyles`
 This asynchronous method sets the `numFmtId` property by reading the `xl/styles.xml` file.
+
+### `loadWorkbook`
+This asynchronous method sets the `sheetId2Name` property by reading metainformation from the `xl/workbook.xml` file.
+
+### `loadZipList`
+This asynchronous method sets the `zipList` property by reading metainformation from the `.xlsx` file.
