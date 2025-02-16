@@ -17,7 +17,7 @@ const xlsx = require ('xlsxtream')
 const workbook = await xlsx.open ('/path/to/book.xlsx')
 
 const worksheet = workbook.sheetByName.Sheet1
-// const worksheet = workbook.sheets [0]
+// const worksheet = workbook.sheets [0] // WARNING: physical order
 
 const stringArrays = await ws.getObjectStream ()
 for await (const [A, B, C] of stringArrays) {
