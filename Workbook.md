@@ -27,6 +27,8 @@ const workbook = await xlsx.open ('/path/to/book.xlsx')
 | `zipList`| ZIP TOC | see `entries`, [`node-stream-zip`](https://www.npmjs.com/package/node-stream-zip)
 
 # Methods
+None of these is to ever be called directly. `await xlsx.open (fileName)` instead
+
 ### `load`
 This top level asynchronous method invokes all other necessary `load... ()`.
 
