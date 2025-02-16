@@ -12,7 +12,9 @@
 
 # Methods
 ## toArrayOfStrings ()
-This synchronous no-arguments method returns an Array of Strings representing values of all cells in this `Row`. Skipped cells (missing from XML) are shown as zero length strings (`''`).
+This synchronous no-arguments method returns an Array of Strings representing values of all cells in this `Row`. 
+
+The array length is determined by the logical index (the `"r"` attribute) of the last `<c>` child element. Skipped cells (missing from XML) are shown as zero length strings (`''`).
 
 This method is used internally by `Worksheet.getObjectStream ()`.
 
