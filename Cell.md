@@ -9,5 +9,5 @@
 | `rawIndex` | String | Logical row number source | The `"r"` attribute value
 
 # Methods
-## valueOf ()
+## `valueOf ()`
 This synchronous no-arguments method returns a String representing the cell's datum.
