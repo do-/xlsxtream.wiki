@@ -15,3 +15,7 @@
 This synchronous no-arguments method returns an Array of Strings representing values of all cells in this `Row`. Skipped cells (missing from XML) are shown as zero length strings (`''`).
 
 This method is used internally by `Worksheet.getObjectStream ()`.
+
+```js
+const [A, B, C] = myRow.toArrayOfStrings ()
+```
