@@ -25,9 +25,21 @@ for await (const [A, B, C] of rows) {
 ## Advanced usage
 ### `getXMLNodeStream`
 This asynchronous no-arguments method returns an instance of object mode readable stream of [XMLNode](https://github.com/do-/node-xml-toolkit/wiki/XMLNode)s representing the worksheet's `<row ...>` elements. 
+```js
+const nodes = await ws.getXMLNodeStream ()
+
+for await (const {localName, attributes, children} of nodes) /*if (localName === THE_WANTED_ONE)*/ {
+// process it
+}
+```
+
 
 ### `getXMLStream`
-This asynchronous no-arguments method returns an instance of binary readable stream representing the worksheet's XML source.
+This asynchronous no-arguments method returns an instance of binary [readable stream](https://nodejs.org/docs/latest/api/stream.html#readable-streams) representing the worksheet's XML source: a single ZIP entry.
+
+```js
+const is = await ws.getXMLStream ().on ('data', chunk => {/*process it*/})
+```
 
 # Properties
 ## General purpose
