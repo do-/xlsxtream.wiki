@@ -31,7 +31,7 @@ for await (const [A, B, C] of stringArrays) {
 }
 
 // advanced processing
-const rows = await ws.getRowStream()
+const rows = await ws.getRowStream ()
 for await (const row of rows) {
   console.log (`Logical #${row.index}, physical #${row.num}`)
   for (const cell of cells) {
