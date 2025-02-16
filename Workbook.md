@@ -8,7 +8,7 @@ You don't call it directly. As reading `.xlsx` requires some asynchronous proces
 ```js
 const xlsx = require ('xlsxtream')
 
-const workbook = xlsx.open ('/path/to/book.xlsx')
+const workbook = await xlsx.open ('/path/to/book.xlsx')
 ```
 # Properties
 ## General purpose
