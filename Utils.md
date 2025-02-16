@@ -1,4 +1,4 @@
-This helper module exports lightweight functions related to date and time formatting.
+This helper module exports lightweight functions for scalar data conversion.
 
 # `toYMD`
 This synchronous function takes the string representing the number of days since `1900-01-01` and returns the `YYYY-MM-DD` string representing the corresponding date.
