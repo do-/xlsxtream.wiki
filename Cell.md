@@ -7,3 +7,7 @@
 | `node` | [XMLNode](https://github.com/do-/node-xml-toolkit/wiki/XMLNode) | The source element | 
 | `parent` | [Row](Row) | The containing row | 
 | `rawIndex` | String | Logical row number source | The `"r"` attribute value
+
+# Methods
+## valueOf ()
+This synchronous no-arguments method returns a String representing the cell's datum.
