@@ -15,9 +15,10 @@ const worksheet = workbook.sheetByName.Sheet1
 This asynchronous no-arguments method returns an instance of object mode readable stream representing the worksheet's rows. For each `<row ...>`, an Array of Strings is returned.
 
 ```js
-const rows = await ws.getObjectStream ()
+const lastRow = await ws.getLastRow ()
+if (lastRow.index > 10000) throw Error ('Size limit exceeded')
 
-for await (const [A, B, C] of rows) {
+for await (const [A, B, C] of (await ws.getObjectStream ())) {
   console.log (`A=${A}, B=${B}, C=${C}`)
   console.log (` (read ${worksheet.position} of ${worksheet.size} bytes)`)
 }
