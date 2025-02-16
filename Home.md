@@ -38,3 +38,5 @@ for await (const row of rows) {
   }
 }
 ```
+# Rationale
+Though [`exceljs`](https://github.com/exceljs/exceljs) is the standard _de facto_ for working with `.xlsx` files in the node.js ecosystem, it appears to be ab it too resource greedy for some applications.
