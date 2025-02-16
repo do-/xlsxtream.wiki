@@ -33,5 +33,5 @@ For more information, consult the API reference:
 
 * [Workbook](Workbook)
   * [Worksheet](Worksheet)
-* [DateTimeUtils](DateTimeUtils)
+* [Utils](Utils)
     
