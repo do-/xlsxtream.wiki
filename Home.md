@@ -28,7 +28,7 @@ for await (const [A, B, C] of stringArrays) {
 const rows = await ws.getRowStream ()
 for await (const row of rows) {
   console.log (`Logical #${row.index}, physical #${row.num}`)
-  for (const cell of cells) {
+  for (const cell of row.cells) {
     if (cell === null) {
       // empty cell, missing from XML
     }
