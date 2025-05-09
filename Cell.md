@@ -12,6 +12,8 @@
 ## `valueOf ()`
 This synchronous no-arguments method overriding the standard [one](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/valueOf) returns a String representing the cell's datum.
 
-Numbers are read from XML as is (so, with `.` as the decimal delimiter, no formatting). Dates are presented in `YYYY-MM-DD` format, time in `HH:MI:SS`. 
+Numbers are read from XML as is (so, with `.` as the decimal delimiter, no formatting). Integer numbers happen to be stored in exponential form (e. g. `'1.946003509E9'`), it's up to you to use [parseFloat ()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/parseFloat), because [parseInt ()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/parseInt) will return the incorrect value in this case.
+
+Dates are presented in `YYYY-MM-DD` format, time in `HH:MI:SS`. 
 
 No effort is made (nor planned) to properly map scalar values to javaScript objects as the presumed module's purpose is to transform `.xlsx` into [CSV](https://datatracker.ietf.org/doc/html/rfc4180) and other text formats for further bulk load into databases and similar operations.
